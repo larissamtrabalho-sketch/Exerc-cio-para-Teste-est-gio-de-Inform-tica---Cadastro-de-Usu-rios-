@@ -1,0 +1,30 @@
+* { 
+   margin: 0;
+   padding: 0; 
+   box-sizing: border-box; 
+}
+
+header{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 90px;
+    background:rgb(19, 15, 43);
+    color: wheat;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+
+}
+
+#all{
+    margin-left: 2vh;
+}
+#tudo{
+    margin-left: 2vh;
+
+}
